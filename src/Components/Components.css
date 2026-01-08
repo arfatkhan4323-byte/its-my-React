@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+
+
+
+.carousel-img {
+  background-color: aqua;
+  max-height: 400px;
+  width: auto;
+  object-fit: contain;
+  border-top-right-radius: 5 solid black;
+}
+
+
+.tra{
+ backdrop-filter: blur(5px);
+}
+
+.card-img {
+    height: 280px;
+}
+
+.card {
+    background: transparent;
+    backdrop-filter: calc(10px);
+}
